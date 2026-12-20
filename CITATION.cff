@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this software."
+title: "Circadian thyroid hormone PBK model: code for Bagga, Johnson and Zhang (2026)"
+type: software
+license: MIT
+repository-code: "https://github.com/pulsatility/2026-Circadian-TH-PBK-Model"
+authors:
+  - family-names: Bagga
+    given-names: Anish D.
+    affiliation: "Washington University School of Medicine"
+  - family-names: Johnson
+    given-names: Brian P.
+    affiliation: "Michigan State University"
+  - family-names: Zhang
+    given-names: Qiang
+    affiliation: "Emory University"
+preferred-citation:
+  type: article
+  title: "Control Theory and Physiologically Based Kinetic Modeling Identify Potential Mechanisms of Thyroid Hormone Circadian Rhythm"
+  authors:
+    - family-names: Bagga
+      given-names: Anish D.
+    - family-names: Johnson
+      given-names: Brian P.
+    - family-names: Zhang
+      given-names: Qiang
+  year: 2026
+references:
+  - type: article
+    title: "A minimal human physiologically based kinetic model of thyroid hormones and chemical disruption of plasma thyroid hormone binding proteins"
+    authors:
+      - family-names: Bagga
+        given-names: A. D.
+      - family-names: Johnson
+        given-names: B. P.
+      - family-names: Zhang
+        given-names: Q.
+    journal: "Frontiers in Endocrinology"
+    volume: 14
+    start: 1168663
+    year: 2023
+    doi: "10.3389/fendo.2023.1168663"

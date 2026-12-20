@@ -1,0 +1,43 @@
+# MATLAB data/figures (too large for GitHub)
+*.mat
+
+# ...except small committed test fixtures. These are subsampled from the large
+# runs in data/paper/ so the test suite can run on a fresh clone, which has no
+# data/ at all. Keep them small enough that nobody thinks about their size.
+!tests/fixtures/*.mat
+*.fig
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.pdf
+*.eps
+*.svg
+
+# Scratch output from the test suite. test_figure_generation writes a real
+# composite here; a relative path resolves to the repo root, so this is
+# <repo>/test_outputs/, not tests/test_outputs/.
+test_outputs/
+
+# Data folders - ignore large result files but keep folder structure
+data/current/*
+data/paper/*
+!data/current/.gitkeep
+!data/paper/.gitkeep
+
+# MATLAB autosave/backup
+*.asv
+*.m~
+
+# Archive/backup folders (too large for GitHub)
+archive/
+
+# macOS
+.DS_Store
+
+# Word lock files
+~$*
+
+# Zenodo upload staging
+data_bundle/
